@@ -1,0 +1,251 @@
+<script>
+
+    // 1. Print numbers from 1 to 10 using a for loop.
+
+    for (var i = 1; i <= 10; i++) {
+        console.log(i)
+    }
+
+
+
+    // 2. Write a for loop to print numbers from user defined range using prompt.
+
+    var i = Number(prompt(''));
+    var num = Number(prompt(''));
+
+    for (i; i <= num; i++) {
+        console.log(i)
+    }
+
+
+
+    // 3. Print numbers from 10 to 1 in reverse order using a for loop.
+
+    for (var i = 10; i >= 1; i--) {
+        console.log(i)
+    }
+
+
+
+    // 4. Write a for loop to print numbers from user defined range in reverse order using prompt.
+
+    var i = Number(prompt(''));
+    var num = Number(prompt(''));
+
+    for ( i; i >= num; i--) {
+        console.log(i)
+    }
+
+
+
+    // 5. Print the frist 10 even numbers using a for loop.
+
+    for (var i = 1; i <= 20; i++) {
+        if (i % 2 === 0) {
+            console.log(i)
+        }
+    }
+
+
+
+    // 6. Write a for loop to print even numbers from 2 to 30.(user degined range using prompt)
+
+    var i = Number(prompt(''));
+    var num = Number(prompt(''));
+
+    for (i; i <= num; i++) {
+        if (i % 2 == 0) {
+            console.log(i)
+        }
+    }
+
+
+
+    // 7. Print only the odd numbers between 1 and 50 using for loop.
+
+    for (var i = 1; i <= 50; i++) {
+        if (i % 2 !== 0) {
+            console.log(i)
+        }
+    }
+
+
+
+    // 8. Write a for loop ot print numbers divisible by 5 from 50 to 100.
+
+    for (var i = 50; i <= 100; i++) {
+        if (i % 5 == 0) {
+            console.log(i)
+        }
+    }
+
+
+
+    // .9 Number between 1-100 that are divisible by both 3 & 5.
+
+    for (var i = 1; i <= 100; i++) {
+        if (i % 3 == 0 && i % 5 == 0) {
+            console.log(i)
+        }
+    }
+
+
+
+    // 10. Find the sum of numbers from 1 to 100 using a for loop.
+
+    var sum = 0;
+
+    for (var i = 1; i <= 100; i++) {
+        sum += i
+    }
+    console.log(sum)
+
+
+
+    // 11. Write a for loop to calculate the sum of numbers from 1 to 200. (user defined range using prompt)
+
+    var i = Number(prompt(''))
+    var num = Number(prompt(''));
+    var sum = 0;
+
+    for (i; i <= num; i++) {
+        sum = sum + i
+    }
+    console.log(sum)
+
+
+
+    // 12. Print the multiplication table of 5 using a for loop.
+
+    for (var i = 1; i <= 10; i++) {
+        console.log(5 * i)
+    }
+
+
+
+    // 13. Write a for loop to print the multiplication table of a given number using prompt.
+
+    var num = Number(prompt(''));
+
+    for (var i = 1; i <= 10; i++) {
+        console.log(num * i)
+    }
+
+
+
+    // 14. Write a for loop to print every third number from 1 to 30. (user defined range using prompt)
+
+    var i = Number(prompt(''))
+    var num = Number(prompt(''));
+
+    for (i; i <= num; i = i + 2) {
+        console.log(i)
+    }
+
+
+
+    // 15. Write a for loop to calculate the sum of numbers from 1 to 100 but stop adding when value exceed 2500.
+
+    var sum = 0;
+
+    for (var i = 1; i <= 100; i++) {
+        sum += i
+        if (sum > 2500) {
+            sum = 0
+        }
+    }
+    console.log(sum)
+
+
+
+    // 16. Write a for loop to calculate the factorial 5.
+
+    var fact = 1;
+
+    for (var i = 5; i >= 1; i--) {
+        fact = fact * i;
+    }
+    console.log(fact)
+
+
+
+    // 17. Write a for loop to calculate the factorial of a given number by user using prompt. 
+
+    var num = Number(prompt(''));
+    var fact = 1;
+
+    for (var i = num; i >= 1; i--) {
+        fact = fact * i
+    }
+    console.log(fact)
+
+
+
+    // 18. Write a for loop to calculate the sum of odd numbers & sum of even numbers from 1 to 50.
+
+    var sum1 = 0;
+    var sum2 = 0;
+
+    for (var i = 1; i <= 50; i++) {
+        if (i % 2 == 0) {
+            sum1 = sum1 + i
+        } else if (i % 2 != 0) {
+            sum2 = sum2 + i
+        }
+    }
+    console.log(sum1)
+    console.log(sum2)
+
+
+
+    // 19. Write a for loop to calculate the average of numbers from 1 to 50.
+
+    var sum = 0;
+
+    for (var i = 1; i <= 50; i++) {
+        sum += i
+    }
+    console.log(sum / 50)
+
+
+
+    // 20. Write a for loop to calculate the sum of squares of numbers from 1 to 10.
+
+    var sum = 0;
+
+    for (var i = 1; i <= 10; i++) {
+        var sq = i * i;
+        sum = sum + sq
+    }
+    console.log(sum)
+
+
+
+    // 21. Write a for loop to print numbers from 1 to 100, but replace multiples of 3 with "web" and multiples of 5 with "app".
+
+    for (var i = 1; i <= 100; i++) {
+        if (i % 3 == 0) {
+            console.log('web')
+        } else if (i % 5 == 0) {
+            console.log('app')
+        } else {
+            console.log(i)
+        }
+    }
+
+
+
+    // 22. Write a for loop to print even numbers from 2 to 20. (user defined range using prompt)
+
+    var i = Number(prompt(''))
+    var num = Number(prompt(''))
+
+    for (i; i <= num; i++) {
+        if (i % 2 == 0) {
+            console.log(i)
+        }
+    }
+
+
+
+</script>
